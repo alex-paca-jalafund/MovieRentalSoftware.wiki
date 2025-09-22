@@ -29,4 +29,5 @@
 ### **Rental**
 
 <img width="2547" height="986" alt="RentalUML" src="https://github.com/user-attachments/assets/bd574e5b-4d8d-405f-b998-b31086ed328e" />
-
+## Link of the Canva presentation
+[Movie Software Canva Presentation](https://www.canva.com/design/DAGztZ5b5WY/ViC5gbaeeeBajd_665Ma2A/edit?utm_content=DAGztZ5b5WY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
