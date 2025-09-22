@@ -1,7 +1,7 @@
 # **Welcome to the MovieRentalSoftware wiki!**
 
 
-**## Movie Software brief Trello organization**
+## **Movie Software brief Trello organization**
 - ID from the uploaded branches:
 <img width="1614" height="658" alt="Screenshot 2025-09-22 101847" src="https://github.com/user-attachments/assets/c1e41c77-39be-42bc-ba0f-0e3e520e4816" />
 
